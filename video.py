@@ -7,7 +7,6 @@ model = YOLO("yolo11n-pose.pt")
 
 # Ruta del video de entrada (adaptada para Windows)
 video_path = os.path.join("recursos", "video-prueba-01.mp4")
-# video_path = "recursos/video-prueba-02.mp4"  # Alternativa con barras normales
 
 # Verificar si el archivo existe
 if not os.path.exists(video_path):
@@ -35,7 +34,7 @@ print(f"FPS: {fps}")
 
 # Configurar writer para MP4
 fourcc = cv2.VideoWriter_fourcc(*'mp4v')
-output_path = 'output_pose_tracking.mp4'
+output_path = 'output_pose_tracking'
 out = cv2.VideoWriter(output_path, fourcc, fps, (width, height))
 
 # Procesar video frame por frame
